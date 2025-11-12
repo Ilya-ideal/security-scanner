@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: security-scanner-config
+  namespace: security-scanner
+data:
+  DATABASE_URL: "postgresql://user:password@security-scanner-db:5432/security_scanner"
+  REDIS_URL: "redis://security-scanner-redis:6379"
+  PROMETHEUS_ENABLED: "true"
